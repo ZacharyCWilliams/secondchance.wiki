@@ -13,3 +13,19 @@
 **Signup Form** (Step 3)
 
 ![Signup Form Step 3](https://i.imgur.com/yZ02O0J.png)
+
+**Browse Profiles**
+
+![Browse Profiles](https://i.imgur.com/c3Q7qkc.png)
+
+**Citizen Profile**
+
+![Citizen Profile](https://i.imgur.com/JUowElO.png)
+
+**Inmate Profile**
+
+![Inmate Profile](https://i.imgur.com/F1wRzB9.png)
+
+**Messages**
+
+![Messages](https://i.imgur.com/aznYxQJ.png)
