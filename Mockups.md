@@ -20,7 +20,7 @@
 
 **Citizen Profile** (What inmate sees)
 
-![Citizen Profile](https://i.imgur.com/JUowElO.png)
+![Citizen Profile](https://i.imgur.com/es4nTb9.png)
 
 **Inmate Profile**
 
