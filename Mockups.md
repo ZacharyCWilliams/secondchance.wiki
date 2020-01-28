@@ -18,7 +18,7 @@
 
 ![Browse Profiles](https://i.imgur.com/c3Q7qkc.png)
 
-**Citizen Profile**
+**Citizen Profile** (What inmate sees)
 
 ![Citizen Profile](https://i.imgur.com/JUowElO.png)
 
@@ -29,3 +29,7 @@
 **Messages**
 
 ![Messages](https://i.imgur.com/aznYxQJ.png)
+
+**Citizen Profile** (What citizen sees)
+
+![Citizen Profile Editable](https://i.imgur.com/m8Y3veF.png)
