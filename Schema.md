@@ -31,6 +31,9 @@
 
 * a `citizen` has_many `messages`
 
+----------------------
+
+Subject to change:
 
 ## `messages`
 
