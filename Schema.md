@@ -45,7 +45,7 @@ Subject to change:
 | `id` | Number | required: true |
 | `inmate_id` | Number | required: true |
 | `citizen_id` | Number | required: true |
-| `message_id ` | Number | required: true |
+| `messages ` | Array (of message_ids) | required: true |
 
 * `conversation` belongs_to an `inmate`
 * `conversation` belongs_to a `citizen`
