@@ -58,3 +58,5 @@ Subject to change:
 | `id` | Number | required: true |
 | `conversation_id` | Number | required: true |
 | `content ` | String | required: true |
+
+* `message` belongs_to a `conversation`
