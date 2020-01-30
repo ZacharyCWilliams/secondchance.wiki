@@ -14,6 +14,7 @@
 | `interests`| Array | required: true | 
 | `goals`| String | required: true | 
 | `inc_date`| String | required: true | 
+| `conversation_id`| Number | required: true | 
 | `charges`| Array | required: true | 
 | `timestamps`| Number | required: true | 
 
@@ -28,6 +29,8 @@
 | `gender` | String | required: true | 
 | `dob` | String | required: true |
 | `location` | String | required: true |
+| `conversation_id`| Number | required: true | 
+| `timestamps`| Number | required: true | 
 
 * a `citizen` has_many `conversations`
 
