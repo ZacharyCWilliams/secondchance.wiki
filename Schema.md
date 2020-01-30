@@ -17,7 +17,7 @@
 | `charges`| Array | required: true | 
 | `timestamps`| Number | required: true | 
 
-* an `inmate` has_many `messages`
+* an `inmate` has_many `conversations`
 
 ## `citizen`
 
@@ -29,20 +29,29 @@
 | `dob` | String | required: true |
 | `location` | String | required: true |
 
-* a `citizen` has_many `messages`
+* a `citizen` has_many `conversations`
 
 ----------------------
 
 Subject to change:
 
-## `messages`
+## `conversation`
 
 |column name | data type | details|
 | -- | -- | -- |
 | `id` | Number | required: true |
 | `inmate_id` | Number | required: true |
 | `citizen_id` | Number | required: true |
-| `content ` | String | required: true |
+| `message_id ` | Number | required: true |
 
-* `messages` belongs_to an `inmate`
-* `messages` belongs_to a `citizen`
+* `conversation` belongs_to an `inmate`
+* `conversation` belongs_to a `citizen`
+* `conversation` has_many `messages`
+
+## `message`
+
+|column name | data type | details|
+| -- | -- | -- |
+| `id` | Number | required: true |
+| `conversation_id` | Number | required: true |
+| `content ` | String | required: true |
